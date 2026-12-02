@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>使用教程 - 魔戒机场 | Clash/Shadowrocket 订阅配置步骤</title>
+<meta name="description" content="魔戒机场使用教程：从注册、购买套餐到 Clash Verge、ClashX、Shadowrocket、v2rayN、Sing-box 各平台订阅导入的完整步骤，含常见报错排查。">
+<meta name="keywords" content="魔戒机场教程,Clash教程,Shadowrocket订阅导入,v2rayN配置,机场使用教程,订阅链接怎么用">
+<meta name="author" content="魔戒机场 MoJie Airport">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#0a0714">
+<link rel="canonical" href="https://mojieairport.com.cn/guide.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="魔戒机场">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="使用教程 - 魔戒机场 | Clash/Shadowrocket/v2rayN 订阅配置图文步骤">
+<meta property="og:description" content="魔戒机场使用教程：从注册、购买套餐到 Clash Verge、ClashX、Shadowrocket、v2rayN、Sing-box 各平台订阅导入的完整步骤，含常见报错排查。">
+<meta property="og:url" content="https://mojieairport.com.cn/guide.html">
+<meta property="og:image" content="https://free.picui.cn/free/2026/06/05/6a229370bf0c1.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230a0714'/%3E%3Ccircle cx='50' cy='50' r='27' fill='none' stroke='%23f5c451' stroke-width='9'/%3E%3Ccircle cx='50' cy='50' r='9' fill='%23b18cff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://free.picui.cn" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"首页","item":"https://mojieairport.com.cn/"},
+{"@type":"ListItem","position":2,"name":"使用教程","item":"https://mojieairport.com.cn/guide.html"}]}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">戒</span>
+      <span>魔戒机场</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="展开菜单" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="index.html" data-nav>首页</a>
+      <a href="plans.html" data-nav>套餐价格</a>
+      <a href="nodes.html" data-nav>节点列表</a>
+      <a href="guide.html" data-nav>使用教程</a>
+      <a href="faq.html" data-nav>常见问题</a>
+      <a href="about.html" data-nav>关于我们</a>
+      <a class="nav-cta" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer">立即注册</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="section" style="padding-top:20px">
+  <div class="wrap">
+    <article class="article">
+      <nav class="crumb" aria-label="面包屑" style="padding:0 0 6px"><a href="index.html">首页</a> / <span>使用教程</span></nav>
+      <h1>魔戒机场使用教程：3 分钟完成订阅配置</h1>
+      <div class="meta-row"><span>更新：2026-11</span><span>适用：全平台</span><span>阅读约 6 分钟</span></div>
+
+      <h2>第一步：注册并领取试用</h2>
+      <p>打开注册页，使用邮箱注册并完成邮件验证。新账号自动获得 <strong>1.5GB 试用流量</strong>，无需付费即可先测速。</p>
+      <p>注册地址：<a href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer">魔戒机场用户中心</a></p>
+
+      <h2>第二步：复制订阅链接</h2>
+      <p>登录用户中心，进入「订阅」页面，按客户端类型复制对应链接：</p>
+      <ul>
+        <li><code>Clash</code> / <code>Clash Meta</code>：复制 Clash 订阅</li>
+        <li><code>Shadowrocket</code> / <code>Stash</code>：复制通用 Base64 订阅</li>
+        <li><code>v2rayN</code> / <code>v2rayNG</code>：复制 v2ray 订阅</li>
+        <li><code>Sing-box</code>：复制 Sing-box 专用配置</li>
+      </ul>
+      <div class="note">订阅链接等同账号凭证，请勿公开分享。泄露后在用户中心点击「重置订阅」即可作废旧链接。</div>
+
+      <h2>第三步：按客户端导入</h2>
+
+      <h3>Windows：Clash Verge Rev</h3>
+      <ol>
+        <li>下载并安装 Clash Verge Rev；</li>
+        <li>左侧「订阅」→ 顶部输入框粘贴链接 → 点击「导入」；</li>
+        <li>右键刚导入的配置 → 「使用」；</li>
+        <li>「设置」中开启「系统代理」或「TUN 模式」。</li>
+      </ol>
+
+      <h3>macOS：ClashX / ClashX Meta</h3>
+      <ol>
+        <li>菜单栏图标 → 「配置」→ 「托管配置」→ 「添加」；</li>
+        <li>粘贴订阅链接并确认，等待下载完成；</li>
+        <li>「设置为系统代理」打勾，出站模式选「规则」。</li>
+      </ol>
+
+      <h3>iOS：Shadowrocket</h3>
+      <ol>
+        <li>首页右上角「+」→ 类型选 <code>Subscribe</code>；</li>
+        <li>URL 粘贴订阅链接，备注随意，保存；</li>
+        <li>左滑该条目点「更新」，随后在「设置」→「全局路由」选「配置」。</li>
+      </ol>
+
+      <h3>Android：v2rayNG / Clash Meta for Android</h3>
+      <ol>
+        <li>左上角菜单 → 「订阅设置」→ 「添加订阅」；</li>
+        <li>粘贴链接保存，返回后点右上角「更新订阅」；</li>
+        <li>选中节点 → 底部「连接」。</li>
+      </ol>
+
+      <h2>第四步：选择节点与分流</h2>
+      <p>建议先用客户端内置的「延迟测试」批量测速，优先选择延迟低且丢包为 0 的节点。日常使用推荐「规则模式」，只有命中规则的域名才走代理，国内站点直连更快、更省流量。</p>
+      <pre><code>推荐分流策略（Clash 规则模式）
+DOMAIN-SUFFIX,openai.com,PROXY
+DOMAIN-SUFFIX,netflix.com,PROXY
+DOMAIN-SUFFIX,bilibili.com,DIRECT
+GEOIP,CN,DIRECT
+MATCH,PROXY</code></pre>
+
+      <h2>常见问题排查</h2>
+      <h3>导入后节点列表为空</h3>
+      <p>多为订阅链接复制不完整或已过期。回到用户中心重新复制，注意不要带上多余空格与换行。</p>
+      <h3>能连上但打不开网页</h3>
+      <p>先确认系统代理或 TUN 已开启；再检查是否为 DNS 污染，将客户端 DNS 改为 <code>https://1.1.1.1/dns-query</code> 后重试。</p>
+      <h3>速度慢</h3>
+      <p>切换至 IPLC 专线节点，或更换协议端口。若仅个别站点慢，多为该站点对机房 IP 限速，换落地地区即可。</p>
+
+      <p style="margin-top:34px"><a class="btn btn-primary" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer">前往注册并复制订阅</a></p>
+    </article>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index.html"><span class="brand-mark">戒</span><span>魔戒机场</span></a>
+        <p>魔戒机场（MoJie Airport）专注提供稳定高速的 Clash / Shadowrocket 订阅服务，全球 70+ 节点，IPLC 专线直连。</p>
+      </div>
+      <div class="foot-col">
+        <p class="foot-heading">产品</p>
+        <a href="plans.html">套餐价格</a>
+        <a href="nodes.html">节点列表</a>
+        <a href="guide.html">使用教程</a>
+      </div>
+      <div class="foot-col">
+        <p class="foot-heading">支持</p>
+        <a href="faq.html">常见问题</a>
+        <a href="about.html">关于我们</a>
+        <a href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer">用户中心</a>
+      </div>
+      <div class="foot-col">
+        <p class="foot-heading">法律</p>
+        <a href="terms.html">服务条款</a>
+        <a href="privacy.html">隐私政策</a>
+        <a href="refund.html">退款政策</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 魔戒机场 MoJie Airport. All rights reserved.</span>
+      <span>本站仅面向海外用户提供网络加速技术服务</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/ad-popup.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
